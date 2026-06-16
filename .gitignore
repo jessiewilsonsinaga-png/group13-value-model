@@ -1,0 +1,4 @@
+# local-only dev helpers — not part of the published site
+server.mjs
+server.log
+node_modules/
